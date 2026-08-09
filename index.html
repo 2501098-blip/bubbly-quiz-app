@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>✨ Bubbly Quiz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;800&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="quiz-container">
+    <div id="start-screen" class="screen active">
+      <h1>🧠 Bubbly Quiz</h1>
+      <p>Test your knowledge in a fun, bubbly way!</p>
+      <button id="start-btn" class="btn">Let's Go! 🚀</button>
+    </div>
+
+    <div id="quiz-screen" class="screen">
+      <div class="top-bar">
+        <span id="question-count">Question 1/5</span>
+        <span id="timer">⏱️ 15</span>
+      </div>
+      <div class="progress-bar">
+        <div id="progress-fill"></div>
+      </div>
+      <h2 id="question-text">Question goes here</h2>
+      <div id="options" class="options"></div>
+    </div>
+
+    <div id="end-screen" class="screen">
+      <h1>🎉 Quiz Complete!</h1>
+      <p id="score-text">You scored 0/5</p>
+      <button id="restart-btn" class="btn">Try Again 🔁</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
